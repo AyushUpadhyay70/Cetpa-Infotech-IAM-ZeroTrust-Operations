@@ -1,0 +1,18 @@
+{
+  "displayName": "CA01-Require-MFA-For-Cetpa-Interns",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "users": {
+      "includeGroups": ["GRP-Cetpa-Interns"],
+      "excludeUsers": ["Cloud Page70", "cetpa.breakglass"]
+    },
+    "applications": {
+      "includeApplications": ["All"]
+    }
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": ["mfa"]
+  }
+}
+

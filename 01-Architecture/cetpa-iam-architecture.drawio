@@ -1,0 +1,109 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="M9jogqtHazC04e_SIydn">
+    <mxGraphModel dx="937" dy="561" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Qf_UPFau15QosYPfUyNf-1" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/identity/Users.svg;points=[[0.5,0,0],[0.499,1,0],[0.247,0.5,0],[0.739,0.5,0],[0.718,0.093,0],[0.972,0.977,0],[0.022,0.972,0],[0.293,0.083,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="36.57" x="120" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="240" width="200" x="40" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=default;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Cetpa Trainers" vertex="1">
+          <mxGeometry height="30" width="140" x="70" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-4" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/identity/Azure_Active_Directory.svg;points=[[0.5,0.007,0],[0.496,0.997,0],[0.111,0.5,0],[0.889,0.5,0],[0.748,0.322,0],[0.997,0.647,0],[0.003,0.647,0],[0.248,0.322,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="43.75" x="398.13" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-5" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/compute/Application_Group.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.5,0],[1,0.5,0],[0.837,0.128,0],[0.87,0.84,0],[0.133,0.842,0],[0.148,0.143,0]];perimeter=ellipsePerimeter;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="680" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-6" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/management_governance/Monitor.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.5,0],[1,0.501,0],[0.87,0.163,0],[0.837,0.87,0],[0.163,0.87,0],[0.153,0.14,0]];perimeter=ellipsePerimeter;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="401.88" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="240" width="200" x="320" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="240" width="200" x="320" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="240" width="200" x="600" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-10" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=light-dark(#8A94A6,#FFFFFF);strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=block;endFill=1;endSize=7;startArrow=none;startFill=0;" value="">
+          <mxGeometry relative="1" width="120" as="geometry">
+            <Array as="points" />
+            <mxPoint x="240" y="120" as="sourcePoint" />
+            <mxPoint x="320" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-11" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=light-dark(#8A94A6,#FFFFFF);strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=block;endFill=1;endSize=7;" value="">
+          <mxGeometry relative="1" width="120" as="geometry">
+            <Array as="points" />
+            <mxPoint x="520" y="120" as="sourcePoint" />
+            <mxPoint x="600" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-12" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=1;strokeColor=light-dark(#8A94A6,#FFFFFF);strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=block;endFill=1;endSize=7;" value="">
+          <mxGeometry relative="1" width="120" as="geometry">
+            <Array as="points" />
+            <mxPoint x="419.5" y="480" as="sourcePoint" />
+            <mxPoint x="420.5" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&lt;b&gt;USERS&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="108.28" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&lt;b&gt;ENTRA ID&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="77.12" x="381.44" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&lt;b&gt;TARGET RESOURCES&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="77.12" x="661.44" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;labelBorderColor=default;" value="Bulk CSV Onboarding" vertex="1">
+          <mxGeometry height="30" width="140" x="350" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;labelBorderColor=default;" value="Dynamic &amp;amp; Security Groups" vertex="1">
+          <mxGeometry height="30" width="140" x="350.01" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;labelBorderColor=default;" value="Conditional Access (MFA)" vertex="1">
+          <mxGeometry height="30" width="140" x="350.01" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;labelBorderColor=default;" value="PIM (JIT Access)" vertex="1">
+          <mxGeometry height="30" width="160" x="340" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;labelBorderColor=default;" value="Access Reviews" vertex="1">
+          <mxGeometry height="30" width="140" x="350" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;labelBorderColor=default;" value="Azure Resource Group (RBAC : Reader)" vertex="1">
+          <mxGeometry height="64" width="140" x="630" y="233" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;labelBorderColor=default;" value="Microsoft 365 Apps" vertex="1">
+          <mxGeometry height="40" width="130" x="635" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=default;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Cetpa Interns" vertex="1">
+          <mxGeometry height="40" width="93.43" x="91.57" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=default;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="HR" vertex="1">
+          <mxGeometry height="30" width="60" x="108.28" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=default;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Break-Glass Admin" vertex="1">
+          <mxGeometry height="40" width="93.43" x="91.57" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;labelBorderColor=default;" value="ServiceNow/ITSM Tickets" vertex="1">
+          <mxGeometry height="40" width="140" x="350" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;labelBorderColor=default;" value="Log Analytics Workspace (KQL)" vertex="1">
+          <mxGeometry height="30" width="140" x="350" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;labelBorderColor=default;" value="Microsoft Graph API" vertex="1">
+          <mxGeometry height="30" width="140" x="350" y="825" as="geometry" />
+        </mxCell>
+        <mxCell id="Qf_UPFau15QosYPfUyNf-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&lt;div&gt;&lt;b&gt;MONITORING&amp;nbsp;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&amp;amp;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&amp;nbsp;ITSM&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="64" width="177.4" x="331.3" y="648" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

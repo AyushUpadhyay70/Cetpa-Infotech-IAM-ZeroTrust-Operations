@@ -1,0 +1,23 @@
+// =========================================================
+// Cetpa Infotech IAM - KQL Security & Audit Queries
+// =========================================================
+
+// Query 1: Failed Sign-in Attempts Monitoring (Brute-Force / Lockout Detection)
+SigninLogs
+| where TimeGenerated > ago(24h)
+| where ResultType != 0
+| project TimeGenerated, UserPrincipalName, IPAddress, ResultType, ResultDescription, AppDisplayName
+| order by TimeGenerated desc
+
+// Query 2: Entra ID Audit Trail (Users, Groups, and Role Changes)
+AuditLogs
+| where TimeGenerated > ago(24h)
+| project TimeGenerated, OperationName, Category, Result, InitiatedBy
+| order by TimeGenerated desc
+
+// Query 3: Azure Subscription Activity & RBAC Operations (Free Tier Monitoring)
+AzureActivity
+| where TimeGenerated > ago(24h)
+| project TimeGenerated, Caller, OperationNameValue, ActivityStatusValue, ResourceGroup
+| order by TimeGenerated desc
+
